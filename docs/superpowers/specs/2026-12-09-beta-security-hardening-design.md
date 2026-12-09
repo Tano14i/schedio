@@ -119,6 +119,7 @@ di dimenticare il controllo.
 
 ## Domande aperte
 
-Nessuna bloccante. Da confermare: l'app è già online con dati reali? Se sì,
-oltre al codice servirà cambiare `SESSION_SECRET` dopo il rilascio e controllare
-nei log eventuali accessi a `/api/auth/demo`.
+Nessuna. L'app non è ancora online (confermato da Fabio, 2026-12-09): nessuna
+rotazione di `SESSION_SECRET` né controllo dei log necessari. Al primo deploy
+generare un `SESSION_SECRET` e un `CRON_SECRET` nuovi e non eseguire `seed` sul
+database di produzione.
